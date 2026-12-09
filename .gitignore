@@ -1,0 +1,5 @@
+*.exe
+*.dat
+*.o
+*.obj
+.vscode/
